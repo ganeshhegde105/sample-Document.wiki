@@ -10,3 +10,5 @@ CLICK OPEN TO PEN THE HOME PAGE
 ---| ---- | ----- |
 01 |         SAMPLE PAGE        | 01 |
 02 |        SAMPLE PAGE 02     | 05 |
+
+![SAMPLE IMAGE](https://github.com/ganeshhegde105/sample-Document/blob/main/Book%20design%20trail%202.png)
